@@ -1,0 +1,10 @@
+name: ara5665
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Road & Pedestrian Safety Planner — Local road & pedestrian safety planner with goals, tasks, deadlines and on-device reminders (ARA 5665, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5665:
+    main: src/main.cr
